@@ -449,4 +449,5 @@ Tabel berikut adalah 10 dari 33 kasus di `tests/test_cases.json` (4 jenis motor,
 #   S I S T E M - P A K A R - K E N D A R A A N - R O D A - 2  
  #   S I S T E M - P A K A R - K E N D A R A A N - R O D A - 2  
  #   S I S T E M - P A K A R - K E N D A R A A N - R O D A - 2  
+ #   S I S T E M - P A K A R - K E N D A R A A N - R O D A - 2  
  
