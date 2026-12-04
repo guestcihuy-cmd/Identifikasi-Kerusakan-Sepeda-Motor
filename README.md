@@ -6,6 +6,7 @@ Aplikasi sistem pakar berbasis CLI (Python) untuk mendiagnosa kerusakan motor da
 |---|---|
 | Domain | Diagnosa kerusakan motor: matic karburator, matic injeksi, bebek tanpa kopling, kopling manual |
 | Metode | Forward Chaining + Certainty Factor (CF) |
+
 | Pembuat | Nasywa Hafiz Syarif / 241011400500 |
 | Kecerdasan Buatan | Sistem Pakar |
 
