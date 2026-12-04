@@ -1,0 +1,472 @@
+{
+  "meta": {
+    "id": "karburator",
+    "urutan": 1,
+    "nama": "Motor matic karburator",
+    "deskripsi": "Bahan bakar dicampur udara lewat karburator, disetel dengan sekrup udara dan spuyer. Tidak ada lampu check engine di speedometer.",
+    "label_solusi": "Solusi atau tindakan"
+  },
+  "gejala": [
+    {
+      "kode": "G01",
+      "deskripsi": "Mesin susah hidup saat pagi hari / kondisi mesin dingin",
+      "kategori": "Starter & Idle",
+      "cf_user": 0.8
+    },
+    {
+      "kode": "G02",
+      "deskripsi": "Mesin susah hidup saat kondisi panas / setelah dipakai jalan",
+      "kategori": "Starter & Idle",
+      "cf_user": 0.7
+    },
+    {
+      "kode": "G03",
+      "deskripsi": "Putaran mesin (RPM) tidak stabil / naik-turun saat langsam (idle)",
+      "kategori": "Starter & Idle",
+      "cf_user": 0.8
+    },
+    {
+      "kode": "G04",
+      "deskripsi": "Mesin sering mati mendadak saat gas dilepas / berhenti di lampu merah",
+      "kategori": "Starter & Idle",
+      "cf_user": 0.8
+    },
+    {
+      "kode": "G05",
+      "deskripsi": "Mesin brebet / tersendat-sendat saat putaran bawah hingga menengah",
+      "kategori": "Performa Mesin",
+      "cf_user": 0.8
+    },
+    {
+      "kode": "G06",
+      "deskripsi": "Tarikan atas ngempos / tertahan saat gas dibuka penuh",
+      "kategori": "Performa Mesin",
+      "cf_user": 0.9
+    },
+    {
+      "kode": "G07",
+      "deskripsi": "Konsumsi bahan bakar (bensin) terasa sangat boros dari biasanya",
+      "kategori": "Bahan Bakar",
+      "cf_user": 0.7
+    },
+    {
+      "kode": "G08",
+      "deskripsi": "Bensin menetes / banjir dari selang pembuangan bawah karburator",
+      "kategori": "Bahan Bakar",
+      "cf_user": 0.95
+    },
+    {
+      "kode": "G09",
+      "deskripsi": "Tercium bau bensin menyengat di sekitar area mesin / karburator",
+      "kategori": "Bahan Bakar",
+      "cf_user": 0.8
+    },
+    {
+      "kode": "G10",
+      "deskripsi": "Knalpot mengeluarkan letupan / suara “nembak-nembak” saat gas ditutup",
+      "kategori": "Pengapian & Gas Buang",
+      "cf_user": 0.8
+    },
+    {
+      "kode": "G11",
+      "deskripsi": "Terasa getaran hebat (gredek) di area CVT saat tarikan awal",
+      "kategori": "Transmisi CVT",
+      "cf_user": 0.9
+    },
+    {
+      "kode": "G12",
+      "deskripsi": "Muncul suara berdecit nyaring dari dalam bak CVT saat mulai jalan",
+      "kategori": "Transmisi CVT",
+      "cf_user": 0.85
+    },
+    {
+      "kode": "G13",
+      "deskripsi": "Terdengar suara kasar / klotok-klotok dari bak CVT saat langsam",
+      "kategori": "Transmisi CVT",
+      "cf_user": 0.85
+    },
+    {
+      "kode": "G14",
+      "deskripsi": "Tarikan awal terasa berat / selip (RPM tinggi tapi motor lambat jalan)",
+      "kategori": "Transmisi CVT",
+      "cf_user": 0.9
+    },
+    {
+      "kode": "G15",
+      "deskripsi": "Motor tidak mau berjalan sama sekali meski mesin menyala & digas",
+      "kategori": "Transmisi CVT",
+      "cf_user": 0.95
+    },
+    {
+      "kode": "G16",
+      "deskripsi": "Terdapat rembesan oli atau gemuk di bagian bawah cover CVT",
+      "kategori": "Transmisi CVT",
+      "cf_user": 0.9
+    },
+    {
+      "kode": "G17",
+      "deskripsi": "Terdengar suara desisan udara halus di sekitar karet intake karburator",
+      "kategori": "Bahan Bakar",
+      "cf_user": 0.85
+    },
+    {
+      "kode": "G18",
+      "deskripsi": "Busi cepat menghitam / basah atau percikan api busi kecil/merah",
+      "kategori": "Pengapian & Gas Buang",
+      "cf_user": 0.9
+    }
+  ],
+  "kerusakan": [
+    {
+      "kode": "K01",
+      "nama": "Karburator Kotor / Tersumbat (Pilot/Main Jet)",
+      "subsistem": "Sistem Bahan Bakar (Karburator)",
+      "ciri_umum": "Mesin susah hidup, brebet pada putaran bawah/atas, busi kering/putih, atau mesin mati saat idle.",
+      "solusi": "Bongkar dan bersihkan karburator menggunakan carb cleaner, tiup pilot jet & main jet dengan kompresor, setel ulang sekrup udara (air screw).",
+      "biaya": "Rp 50.000 - Rp 100.000",
+      "urgensi": "Sedang"
+    },
+    {
+      "kode": "K02",
+      "nama": "Karet Vakum (Diafragma) Karburator Robek / Melar",
+      "subsistem": "Sistem Bahan Bakar (Karburator)",
+      "ciri_umum": "Tarikan atas ngempos/tertahan, kecepatan maksimal turun drastis, mesin tersendat saat gas dibuka penuh.",
+      "solusi": "Ganti karet vakum (diaphragm) skep karburator dengan yang baru dan periksa per skep.",
+      "biaya": "Rp 65.000 - Rp 180.000",
+      "urgensi": "Sedang"
+    },
+    {
+      "kode": "K03",
+      "nama": "Jarum Pelampung / Pelampung Karburator Rusak",
+      "subsistem": "Sistem Bahan Bakar (Karburator)",
+      "ciri_umum": "Bensin banjir/menetes dari selang pembuangan karburator, bau bensin menyengat, mesin susah hidup saat panas.",
+      "solusi": "Bersihkan dudukan jarum pelampung, ganti jarum pelampung (float valve) jika ujung karet aus, atau atur tinggi pelampung.",
+      "biaya": "Rp 45.000 - Rp 120.000",
+      "urgensi": "Sedang"
+    },
+    {
+      "kode": "K04",
+      "nama": "Auto Choke (Cuk Otomatis) Rusak",
+      "subsistem": "Sistem Bahan Bakar (Karburator)",
+      "ciri_umum": "Mesin susah hidup saat pagi hari/dingin, atau putaran mesin (RPM) tetap tinggi meski mesin sudah panas dan boros bensin.",
+      "solusi": "Periksa soket & kabel auto choke, ukur hambatan dengan multitester, ganti unit auto choke jika macet/putus.",
+      "biaya": "Rp 85.000 - Rp 220.000",
+      "urgensi": "Sedang"
+    },
+    {
+      "kode": "K05",
+      "nama": "Intake Manifold / Insulator Bocor (Retak)",
+      "subsistem": "Sistem Bahan Bakar & Udara",
+      "ciri_umum": "Langsam/idle tidak stabil (naik turun sendiri), susah langsam rendah, terdengar suara desisan udara di area karburator.",
+      "solusi": "Periksa karet intake manifold dan O-ring, ganti karet intake jika retak atau getas.",
+      "biaya": "Rp 50.000 - Rp 130.000",
+      "urgensi": "Tinggi"
+    },
+    {
+      "kode": "K06",
+      "nama": "V-Belt Aus / Retak / Putus",
+      "subsistem": "Transmisi CVT",
+      "ciri_umum": "Tarikan awal berat/selip, muncul suara berdecit dari box CVT, top speed berkurang, atau motor tidak mau jalan sama sekali meski mesin hidup.",
+      "solusi": "Buka cover CVT, periksa keretakan V-belt, segera ganti V-belt baru sesuai spesifikasi motor.",
+      "biaya": "Rp 120.000 - Rp 250.000",
+      "urgensi": "Tinggi"
+    },
+    {
+      "kode": "K07",
+      "nama": "Roller CVT Peyang / Aus",
+      "subsistem": "Transmisi CVT",
+      "ciri_umum": "Suara kasar/klotok-klotok pada bak CVT saat langsam atau akselerasi, akselerasi tersendat/tidak mulus.",
+      "solusi": "Ganti satu set roller CVT (6 buah) dengan berat standar pabrik atau sesuai kebutuhan, bersihkan rumah roller.",
+      "biaya": "Rp 55.000 - Rp 120.000",
+      "urgensi": "Sedang"
+    },
+    {
+      "kode": "K08",
+      "nama": "Kampas Ganda (Clutch Shoe) Aus / Kotor",
+      "subsistem": "Transmisi CVT",
+      "ciri_umum": "Getaran hebat (gredek) pada CVT saat tarikan awal/kecepatan rendah, tarikan awal selip/berdecit.",
+      "solusi": "Bersihkan mangkok dan kampas ganda dari debu/oli, amplas halus permukaan kampas, atau ganti kampas ganda jika sudah tipis.",
+      "biaya": "Rp 150.000 - Rp 350.000",
+      "urgensi": "Sedang"
+    },
+    {
+      "kode": "K09",
+      "nama": "Seal Kruk As / Seal Pulley CVT Bocor",
+      "subsistem": "Transmisi CVT & Mesin",
+      "ciri_umum": "Oli mesin atau gemuk (grease) masuk ke area CVT, V-belt basah dan selip parah, tenaga hilang saat menanjak.",
+      "solusi": "Ganti seal kruk as atau seal pulley belakang yang bocor, cuci bersih seluruh komponen CVT dari sisa oli/gemuk.",
+      "biaya": "Rp 75.000 - Rp 160.000",
+      "urgensi": "Tinggi"
+    },
+    {
+      "kode": "K10",
+      "nama": "Busi Mati / Kotor / Pengapian Lemah (Koil/CDI)",
+      "subsistem": "Sistem Pengapian",
+      "ciri_umum": "Mesin susah distarter maupun diengkol, brebet parah, muncul letupan dari knalpot (nembak-nembak), busi basah/hitam.",
+      "solusi": "Periksa percikan api busi, bersihkan atau ganti busi baru, cek cop busi, koil, dan CDI.",
+      "biaya": "Rp 25.000 - Rp 250.000",
+      "urgensi": "Tinggi"
+    }
+  ],
+  "aturan": [
+    {
+      "id": "R01",
+      "kerusakan": "K01",
+      "gejala": "G03",
+      "mb": 0.75,
+      "md": 0.05
+    },
+    {
+      "id": "R02",
+      "kerusakan": "K01",
+      "gejala": "G04",
+      "mb": 0.85,
+      "md": 0.05
+    },
+    {
+      "id": "R03",
+      "kerusakan": "K01",
+      "gejala": "G05",
+      "mb": 0.9,
+      "md": 0.05
+    },
+    {
+      "id": "R04",
+      "kerusakan": "K01",
+      "gejala": "G10",
+      "mb": 0.65,
+      "md": 0.1
+    },
+    {
+      "id": "R05",
+      "kerusakan": "K02",
+      "gejala": "G05",
+      "mb": 0.7,
+      "md": 0.1
+    },
+    {
+      "id": "R06",
+      "kerusakan": "K02",
+      "gejala": "G06",
+      "mb": 0.95,
+      "md": 0.05
+    },
+    {
+      "id": "R07",
+      "kerusakan": "K02",
+      "gejala": "G07",
+      "mb": 0.65,
+      "md": 0.1
+    },
+    {
+      "id": "R08",
+      "kerusakan": "K03",
+      "gejala": "G02",
+      "mb": 0.75,
+      "md": 0.05
+    },
+    {
+      "id": "R09",
+      "kerusakan": "K03",
+      "gejala": "G07",
+      "mb": 0.85,
+      "md": 0.05
+    },
+    {
+      "id": "R10",
+      "kerusakan": "K03",
+      "gejala": "G08",
+      "mb": 0.98,
+      "md": 0.02
+    },
+    {
+      "id": "R11",
+      "kerusakan": "K03",
+      "gejala": "G09",
+      "mb": 0.9,
+      "md": 0.05
+    },
+    {
+      "id": "R12",
+      "kerusakan": "K04",
+      "gejala": "G01",
+      "mb": 0.9,
+      "md": 0.05
+    },
+    {
+      "id": "R13",
+      "kerusakan": "K04",
+      "gejala": "G03",
+      "mb": 0.7,
+      "md": 0.1
+    },
+    {
+      "id": "R14",
+      "kerusakan": "K04",
+      "gejala": "G07",
+      "mb": 0.8,
+      "md": 0.05
+    },
+    {
+      "id": "R15",
+      "kerusakan": "K05",
+      "gejala": "G01",
+      "mb": 0.7,
+      "md": 0.1
+    },
+    {
+      "id": "R16",
+      "kerusakan": "K05",
+      "gejala": "G03",
+      "mb": 0.9,
+      "md": 0.05
+    },
+    {
+      "id": "R17",
+      "kerusakan": "K05",
+      "gejala": "G04",
+      "mb": 0.8,
+      "md": 0.05
+    },
+    {
+      "id": "R18",
+      "kerusakan": "K05",
+      "gejala": "G10",
+      "mb": 0.75,
+      "md": 0.05
+    },
+    {
+      "id": "R19",
+      "kerusakan": "K05",
+      "gejala": "G17",
+      "mb": 0.95,
+      "md": 0.02
+    },
+    {
+      "id": "R20",
+      "kerusakan": "K06",
+      "gejala": "G06",
+      "mb": 0.75,
+      "md": 0.1
+    },
+    {
+      "id": "R21",
+      "kerusakan": "K06",
+      "gejala": "G12",
+      "mb": 0.85,
+      "md": 0.05
+    },
+    {
+      "id": "R22",
+      "kerusakan": "K06",
+      "gejala": "G14",
+      "mb": 0.85,
+      "md": 0.05
+    },
+    {
+      "id": "R23",
+      "kerusakan": "K06",
+      "gejala": "G15",
+      "mb": 0.98,
+      "md": 0.02
+    },
+    {
+      "id": "R24",
+      "kerusakan": "K07",
+      "gejala": "G06",
+      "mb": 0.7,
+      "md": 0.1
+    },
+    {
+      "id": "R25",
+      "kerusakan": "K07",
+      "gejala": "G13",
+      "mb": 0.95,
+      "md": 0.05
+    },
+    {
+      "id": "R26",
+      "kerusakan": "K07",
+      "gejala": "G14",
+      "mb": 0.75,
+      "md": 0.1
+    },
+    {
+      "id": "R27",
+      "kerusakan": "K08",
+      "gejala": "G11",
+      "mb": 0.95,
+      "md": 0.05
+    },
+    {
+      "id": "R28",
+      "kerusakan": "K08",
+      "gejala": "G12",
+      "mb": 0.8,
+      "md": 0.05
+    },
+    {
+      "id": "R29",
+      "kerusakan": "K08",
+      "gejala": "G14",
+      "mb": 0.85,
+      "md": 0.05
+    },
+    {
+      "id": "R30",
+      "kerusakan": "K09",
+      "gejala": "G11",
+      "mb": 0.75,
+      "md": 0.1
+    },
+    {
+      "id": "R31",
+      "kerusakan": "K09",
+      "gejala": "G14",
+      "mb": 0.9,
+      "md": 0.05
+    },
+    {
+      "id": "R32",
+      "kerusakan": "K09",
+      "gejala": "G16",
+      "mb": 0.98,
+      "md": 0.02
+    },
+    {
+      "id": "R33",
+      "kerusakan": "K10",
+      "gejala": "G01",
+      "mb": 0.8,
+      "md": 0.05
+    },
+    {
+      "id": "R34",
+      "kerusakan": "K10",
+      "gejala": "G02",
+      "mb": 0.75,
+      "md": 0.05
+    },
+    {
+      "id": "R35",
+      "kerusakan": "K10",
+      "gejala": "G05",
+      "mb": 0.85,
+      "md": 0.05
+    },
+    {
+      "id": "R36",
+      "kerusakan": "K10",
+      "gejala": "G10",
+      "mb": 0.85,
+      "md": 0.05
+    },
+    {
+      "id": "R37",
+      "kerusakan": "K10",
+      "gejala": "G18",
+      "mb": 0.98,
+      "md": 0.02
+    }
+  ]
+}

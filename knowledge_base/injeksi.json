@@ -1,0 +1,553 @@
+{
+  "meta": {
+    "id": "injeksi",
+    "urutan": 2,
+    "nama": "Motor matic injeksi (EFI)",
+    "deskripsi": "Bahan bakar disemprot injektor dan diatur ECU (PGM-FI, Yamaha Fi, Suzuki FI). Biasanya ada lampu MIL atau check engine di speedometer.",
+    "label_solusi": "Solusi dan setting ECU"
+  },
+  "gejala": [
+    {
+      "kode": "G01",
+      "deskripsi": "Lampu indikator MIL (Check Engine) di speedometer menyala terus atau berkedip",
+      "kategori": "Indikator ECU",
+      "cf_user": 0.95
+    },
+    {
+      "kode": "G02",
+      "deskripsi": "Mesin susah hidup saat pagi hari / suhu dingin",
+      "kategori": "Starter & Idle",
+      "cf_user": 0.8
+    },
+    {
+      "kode": "G03",
+      "deskripsi": "Mesin mati mendadak saat jalan dan starter elektrik (ACG) tidak merespons",
+      "kategori": "Pengapian & Sensor",
+      "cf_user": 0.9
+    },
+    {
+      "kode": "G04",
+      "deskripsi": "Putaran langsam (RPM) terlalu tinggi atau naik-turun sendiri (hunting)",
+      "kategori": "Udara & Idle",
+      "cf_user": 0.85
+    },
+    {
+      "kode": "G05",
+      "deskripsi": "Mesin sering mati saat gas dilepas atau berhenti di kemacetan",
+      "kategori": "Udara & Idle",
+      "cf_user": 0.85
+    },
+    {
+      "kode": "G06",
+      "deskripsi": "Mesin brebet / tersendat-sendat pada bukaan gas tertentu (1/4 - 1/2 gas)",
+      "kategori": "Sensor & Bahan Bakar",
+      "cf_user": 0.9
+    },
+    {
+      "kode": "G07",
+      "deskripsi": "Tarikan atas ngempos / hilang tenaga saat gas dibuka penuh atau menanjak",
+      "kategori": "Bahan Bakar (FI)",
+      "cf_user": 0.9
+    },
+    {
+      "kode": "G08",
+      "deskripsi": "Suara dengungan fuel pump saat kontak ON terdengar lemah atau tidak ada",
+      "kategori": "Bahan Bakar (FI)",
+      "cf_user": 0.95
+    },
+    {
+      "kode": "G09",
+      "deskripsi": "Konsumsi bensin menjadi sangat boros dan knalpot pedih di mata",
+      "kategori": "Sensor & Emisi",
+      "cf_user": 0.85
+    },
+    {
+      "kode": "G10",
+      "deskripsi": "Suhu mesin cepat panas (overheat) / indikator suhu menyala / kipas error",
+      "kategori": "Sensor Suhu",
+      "cf_user": 0.85
+    },
+    {
+      "kode": "G11",
+      "deskripsi": "Tegangan aki lemah (< 12V), klakson pelan, dan speedometer sempat meredup",
+      "kategori": "Kelistrikan ECU",
+      "cf_user": 0.9
+    },
+    {
+      "kode": "G12",
+      "deskripsi": "Performa motor terasa berat/tertahan setelah bongkar throttle body atau ganti part",
+      "kategori": "Setting ECU",
+      "cf_user": 0.85
+    },
+    {
+      "kode": "G13",
+      "deskripsi": "Terasa getaran kasar (gredek) atau suara berdecit dari bak CVT saat tarikan awal",
+      "kategori": "Transmisi CVT",
+      "cf_user": 0.9
+    },
+    {
+      "kode": "G14",
+      "deskripsi": "Muncul suara klotok-klotok dari area CVT saat mesin langsam",
+      "kategori": "Transmisi CVT",
+      "cf_user": 0.85
+    }
+  ],
+  "kerusakan": [
+    {
+      "kode": "K01",
+      "nama": "Fuel Pump Lemah / Filter Bensin (Rotak) Tersumbat",
+      "subsistem": "Sistem Bahan Bakar (FI)",
+      "ciri_umum": "Mesin susah hidup, brebet saat digas mendadak, motor mati saat digas penuh atau menanjak, tekanan bensin di bawah standar (294 kPa / 43 psi).",
+      "solusi": "Ukur tekanan bahan bakar dengan Fuel Pressure Gauge; bersihkan atau ganti saringan bensin (pampers) dan dinamo rotak fuel pump.",
+      "biaya": "Rp 150.000 - Rp 380.000",
+      "urgensi": "Tinggi"
+    },
+    {
+      "kode": "K02",
+      "nama": "Injektor Kotor / Tersumbat / Bocor",
+      "subsistem": "Sistem Bahan Bakar (FI)",
+      "ciri_umum": "Tarikan awal tersendat, langsam tidak rata, konsumsi bensin boros, akselerasi berat, atau mesin susah hidup saat panas.",
+      "solusi": "Lakukan pembersihan injektor dengan alat ultrasonic / infus injector cleaner, periksa O-ring injektor, ganti injektor jika semprotan tidak mengabut.",
+      "biaya": "Rp 85.000 - Rp 350.000",
+      "urgensi": "Sedang"
+    },
+    {
+      "kode": "K03",
+      "nama": "Throttle Body Kotor & Sensor TPS Error / Aus",
+      "subsistem": "Sistem Udara & Sensor ECU",
+      "ciri_umum": "Gas nyangkut (RPM tinggi sendiri), brebet di bukaan gas tertentu (misal 1/4 gas), kode MIL berkedip (8 kedipan Honda / kode 15 Yamaha).",
+      "solusi": "Bersihkan throttle body dengan throttle body cleaner, periksa voltase TPS (0.45V - 0.50V tertutup penuh), ganti sensor TPS dan lakukan Reset TP / Reset ECU.",
+      "biaya": "Rp 120.000 - Rp 320.000",
+      "urgensi": "Tinggi"
+    },
+    {
+      "kode": "K04",
+      "nama": "Sensor CKP (Crankshaft Position) Bermasalah / Kotor",
+      "subsistem": "Sistem Pengapian & Sensor ECU",
+      "ciri_umum": "Mesin mati mendadak dan tidak bisa distarter (starter mati total pada tipe ACG), kode MIL berkedip (52 kedipan Honda / kode 12 Yamaha).",
+      "solusi": "Periksa soket CKP dari jamur/air, bersihkan permukaan sensor CKP di area magnet, ukur tahanan kabel, ganti sensor CKP jika putus.",
+      "biaya": "Rp 180.000 - Rp 450.000",
+      "urgensi": "Tinggi"
+    },
+    {
+      "kode": "K05",
+      "nama": "Sensor EOT / ECT (Suhu Mesin) Rusak",
+      "subsistem": "Sensor Manajemen Mesin (ECU)",
+      "ciri_umum": "Kipas radiator menyala terus atau mati total, campuran bensin terlalu kaya (boros) saat panas, susah hidup saat dingin, kode MIL (7 kedipan Honda / kode 21 Yamaha).",
+      "solusi": "Periksa konektor sensor EOT/ECT, cek nilai hambatan sensor dengan multitester, ganti sensor suhu dan hapus kode error (DTC) di ECU.",
+      "biaya": "Rp 110.000 - Rp 260.000",
+      "urgensi": "Sedang"
+    },
+    {
+      "kode": "K06",
+      "nama": "Sensor O2 (Oxygen Sensor) Kotor / Rusak",
+      "subsistem": "Sistem Emisi & Koreksi AFR",
+      "ciri_umum": "Konsumsi bahan bakar sangat boros, knalpot berbau bensin menyengat dan berasap hitam tipis, kode MIL (21 kedipan Honda / kode 24 Yamaha).",
+      "solusi": "Periksa kabel sensor O2 di leher knalpot dari gigitan tikus/putus, bersihkan kerak karbon atau ganti sensor O2, lalu reset histori ECU.",
+      "biaya": "Rp 220.000 - Rp 480.000",
+      "urgensi": "Sedang"
+    },
+    {
+      "kode": "K07",
+      "nama": "Aktuator IACV / ISC (Idle Speed Control) Macet",
+      "subsistem": "Sistem Udara & Langsam (ECU)",
+      "ciri_umum": "Langsam/idle terlalu tinggi atau mesin langsung mati saat gas dilepas, RPM naik-turun saat mesin dingin/panas, kode MIL (29 kedipan Honda / kode 37 Yamaha).",
+      "solusi": "Bongkar unit IACV/ISC pada throttle body, bersihkan kerak karbon pada katup plunger, pastikan per tidak macet, lalu reset ISC via scanner/DLC.",
+      "biaya": "Rp 140.000 - Rp 320.000",
+      "urgensi": "Sedang"
+    },
+    {
+      "kode": "K08",
+      "nama": "Tegangan Aki Drop / Sistem Pengisian (Kiprok/Spul) Lemah",
+      "subsistem": "Sistem Kelistrikan Utama ECU",
+      "ciri_umum": "Starter elektrik lemah/tidak kuat, lampu MIL redup/berkedip tidak beraturan, ECU gagal membaca sensor akibat tegangan di bawah 11.5 Volt.",
+      "solusi": "Ukur tegangan aki (standar 12.4V - 12.8V mati, 13.8V - 14.5V menyala), cas atau ganti aki, periksa kiprok (regulator) dan spul pengisian.",
+      "biaya": "Rp 180.000 - Rp 420.000",
+      "urgensi": "Tinggi"
+    },
+    {
+      "kode": "K09",
+      "nama": "V-Belt Aus / Roller Peyang / Kampas Ganda Gredek",
+      "subsistem": "Transmisi CVT",
+      "ciri_umum": "Getaran hebat (gredek) saat tarikan awal, suara berdecit atau klotok-klotok dari box CVT, top speed turun meski mesin sehat.",
+      "solusi": "Buka cover CVT, bersihkan mangkok ganda, ganti komponen yang aus (V-belt, roller 1 set, atau kampas ganda).",
+      "biaya": "Rp 150.000 - Rp 450.000",
+      "urgensi": "Sedang"
+    },
+    {
+      "kode": "K10",
+      "nama": "ECU (Engine Control Unit) Error / Parameter AFR Melenceng",
+      "subsistem": "Otak Manajemen Mesin (ECU)",
+      "ciri_umum": "Lampu MIL menyala terus tanpa kedipan, performa mesin tertahan setelah ganti knalpot/filter/servis besar, atau histori error menumpuk di memori ECU.",
+      "solusi": "Lakukan prosedur Reset ECU / ECM, Reset TP (Throttle Position), dan penyesuaian Altitude Mode (Mode Ketinggian) atau CO Adjustment.",
+      "biaya": "Rp 50.000 - Rp 150.000 (Jasa Reset)",
+      "urgensi": "Tinggi"
+    }
+  ],
+  "aturan": [
+    {
+      "id": "R01",
+      "kerusakan": "K01",
+      "gejala": "G02",
+      "mb": 0.7,
+      "md": 0.1
+    },
+    {
+      "id": "R02",
+      "kerusakan": "K01",
+      "gejala": "G07",
+      "mb": 0.95,
+      "md": 0.05
+    },
+    {
+      "id": "R03",
+      "kerusakan": "K01",
+      "gejala": "G08",
+      "mb": 0.98,
+      "md": 0.02
+    },
+    {
+      "id": "R04",
+      "kerusakan": "K02",
+      "gejala": "G02",
+      "mb": 0.75,
+      "md": 0.05
+    },
+    {
+      "id": "R05",
+      "kerusakan": "K02",
+      "gejala": "G05",
+      "mb": 0.8,
+      "md": 0.05
+    },
+    {
+      "id": "R06",
+      "kerusakan": "K02",
+      "gejala": "G06",
+      "mb": 0.85,
+      "md": 0.05
+    },
+    {
+      "id": "R07",
+      "kerusakan": "K02",
+      "gejala": "G09",
+      "mb": 0.75,
+      "md": 0.1
+    },
+    {
+      "id": "R08",
+      "kerusakan": "K03",
+      "gejala": "G01",
+      "mb": 0.85,
+      "md": 0.05
+    },
+    {
+      "id": "R09",
+      "kerusakan": "K03",
+      "gejala": "G04",
+      "mb": 0.8,
+      "md": 0.05
+    },
+    {
+      "id": "R10",
+      "kerusakan": "K03",
+      "gejala": "G06",
+      "mb": 0.95,
+      "md": 0.02
+    },
+    {
+      "id": "R11",
+      "kerusakan": "K03",
+      "gejala": "G12",
+      "mb": 0.8,
+      "md": 0.05
+    },
+    {
+      "id": "R12",
+      "kerusakan": "K04",
+      "gejala": "G01",
+      "mb": 0.9,
+      "md": 0.05
+    },
+    {
+      "id": "R13",
+      "kerusakan": "K04",
+      "gejala": "G03",
+      "mb": 0.98,
+      "md": 0.02
+    },
+    {
+      "id": "R14",
+      "kerusakan": "K05",
+      "gejala": "G01",
+      "mb": 0.85,
+      "md": 0.05
+    },
+    {
+      "id": "R15",
+      "kerusakan": "K05",
+      "gejala": "G02",
+      "mb": 0.75,
+      "md": 0.1
+    },
+    {
+      "id": "R16",
+      "kerusakan": "K05",
+      "gejala": "G09",
+      "mb": 0.7,
+      "md": 0.1
+    },
+    {
+      "id": "R17",
+      "kerusakan": "K05",
+      "gejala": "G10",
+      "mb": 0.95,
+      "md": 0.02
+    },
+    {
+      "id": "R18",
+      "kerusakan": "K06",
+      "gejala": "G01",
+      "mb": 0.85,
+      "md": 0.05
+    },
+    {
+      "id": "R19",
+      "kerusakan": "K06",
+      "gejala": "G09",
+      "mb": 0.95,
+      "md": 0.02
+    },
+    {
+      "id": "R20",
+      "kerusakan": "K07",
+      "gejala": "G01",
+      "mb": 0.8,
+      "md": 0.05
+    },
+    {
+      "id": "R21",
+      "kerusakan": "K07",
+      "gejala": "G04",
+      "mb": 0.95,
+      "md": 0.02
+    },
+    {
+      "id": "R22",
+      "kerusakan": "K07",
+      "gejala": "G05",
+      "mb": 0.9,
+      "md": 0.05
+    },
+    {
+      "id": "R23",
+      "kerusakan": "K08",
+      "gejala": "G01",
+      "mb": 0.7,
+      "md": 0.1
+    },
+    {
+      "id": "R24",
+      "kerusakan": "K08",
+      "gejala": "G03",
+      "mb": 0.8,
+      "md": 0.05
+    },
+    {
+      "id": "R25",
+      "kerusakan": "K08",
+      "gejala": "G11",
+      "mb": 0.98,
+      "md": 0.02
+    },
+    {
+      "id": "R26",
+      "kerusakan": "K09",
+      "gejala": "G13",
+      "mb": 0.95,
+      "md": 0.02
+    },
+    {
+      "id": "R27",
+      "kerusakan": "K09",
+      "gejala": "G14",
+      "mb": 0.9,
+      "md": 0.05
+    },
+    {
+      "id": "R28",
+      "kerusakan": "K10",
+      "gejala": "G01",
+      "mb": 0.85,
+      "md": 0.05
+    },
+    {
+      "id": "R29",
+      "kerusakan": "K10",
+      "gejala": "G06",
+      "mb": 0.75,
+      "md": 0.1
+    },
+    {
+      "id": "R30",
+      "kerusakan": "K10",
+      "gejala": "G12",
+      "mb": 0.95,
+      "md": 0.02
+    }
+  ],
+  "panduan": {
+    "judul": "Panduan setting dan reset ECU",
+    "catatan": "Catatan Teknis: Berbeda dengan karburator yang disetel manual via sekrup angin/spuyer, ECU injeksi dikalibrasi melalui prosedur reset sensor & penyesuaian parameter digital.",
+    "kolom": [
+      "No",
+      "Jenis setting",
+      "Kapan wajib",
+      "Alat",
+      "Prosedur",
+      "Parameter standar"
+    ],
+    "baris": [
+      [
+        1,
+        "Reset Memori Kode Error (Clear DTC)",
+        "Setiap selesai memperbaiki sensor yang rusak atau saat lampu MIL berkedip menampilkan kode kerusakan.",
+        "DLC Short Connector (jumper kabel) untuk Honda / Diagnostic Scanner (HIDS / YDT / OBD2).",
+        "1. Kontak OFF, pasang jumper DLC (kabel hijau & coklat) atau colok scanner.\n2. Putar kontak ON (MIL berkedip).\n3. Cabut jumper DLC lalu pasang kembali dalam waktu kurang dari 5 detik.\n4. Lampu MIL akan berkedip cepat tanda memori error terhapus.",
+        "0 Kode Error (MIL mati setelah 2 detik kontak ON)"
+      ],
+      [
+        2,
+        "Reset Sensor TP (Throttle Position) / Inisialisasi ECU",
+        "Wajib setelah membersihkan Throttle Body, melepas soket TPS, mengganti sensor TPS, atau tarikan terasa brebet.",
+        "Jumper DLC + Jumper Kabel Sensor EOT/ECT (Honda) atau YDT Scanner (Yamaha).",
+        "1. Kontak OFF, pasang jumper DLC dan jumper soket sensor EOT.\n2. Putar kontak ON, cabut jumper EOT dalam waktu < 10 detik.\n3. Lampu MIL berkedip cepat (pola 0.3 detik) tanda kalibrasi titik 0 derajat gas berhasil.",
+        "Voltase TPS tertutup penuh: 0.45V - 0.50V (0 derajat)"
+      ],
+      [
+        3,
+        "Setting Altitude Mode (Mode Ketinggian Dataran)",
+        "Saat motor sering dipakai di daerah pegunungan (> 2.000 mdpl) atau dikembalikan ke dataran rendah (0 - 2.000 mdpl) agar campuran bensin (AFR) akurat.",
+        "Jumper DLC + Handle Gas (Honda PGM-FI).",
+        "1. Kontak OFF, pasang jumper DLC.\n2. Tarik gas penuh (100%) dan tahan, lalu putar kontak ON.\n3. Tunggu MIL berkedip cepat, lalu:\n   - Mode 1 (0-2000 mdpl): Lepas gas penuh.\n   - Mode 2 (2000-2500 mdpl): Tarik & lepas gas 1x.\n   - Mode 3 (2500-3500 mdpl): Tarik & lepas gas 2x.",
+        "Mode 1 (0 - 2.000 mdpl) untuk wilayah perkotaan/pantai"
+      ],
+      [
+        4,
+        "Penyetelan Putaran Langsam (Idle Speed / RPM) & Reset ISC",
+        "Saat langsam terlalu rendah (mudah mati), terlalu tinggi, atau setelah membersihkan katup IACV/ISC.",
+        "Obeng minus kecil (untuk sekrup udara Honda) atau Diagnostic Scanner (untuk reset nilai learning ISC Yamaha).",
+        "1. Panaskan mesin hingga suhu kerja normal (80°C).\n2. Pada Honda (sekrup idle manual): putar idle air screw hingga RPM mencapai spesifikasi.\n3. Pada Yamaha/Suzuki (ISC otomatis): lakukan Reset ISC Learning via scanner agar langkah katup udara kembali ke titik tengah.",
+        "1.400 ± 100 RPM (Skutik 110cc - 125cc)\n1.500 ± 100 RPM (Skutik 150cc - 160cc)"
+      ],
+      [
+        5,
+        "Penyetelan CO (Carbon Monoxide / Basah-Kering Bensin)",
+        "Saat ganti knalpot racing/bobokan, ganti filter udara, atau tarikan terasa terlalu kering (nembak) / terlalu basah (boros).",
+        "Diagnostic Scanner (Yamaha Diagnostic Tool / HIDS / FIDT) atau ECU Racing (aRacer / Juken).",
+        "1. Hubungkan scanner ke soket diagnostik motor.\n2. Masuk ke menu “CO Adjustment” (Yamaha) atau “Fuel Trim / Injector Duration”.\n3. Naikkan nilai (+2 s/d +6) untuk memperkaya bensin, atau turunkan (-2 s/d -6) jika terlalu boros.",
+        "Standar CO Pabrik: 0 (Range penyesuaian -30 s/d +30)"
+      ],
+      [
+        6,
+        "Kalibrasi / Reset CKP & Sistem ISS (Idling Stop System)",
+        "Setelah mengganti sensor CKP, membuka magnet, atau fitur Idling Stop System (ISS) tidak mau aktif otomatis.",
+        "Multitester & Scanner (atau prosedur otomatis kondisi kerja mesin).",
+        "1. Pastikan tegangan aki minimal 12.4 Volt.\n2. Pastikan sensor EOT membaca suhu mesin > 60°C.\n3. Jalankan motor melebihi kecepatan 10 km/jam sekali untuk mengaktifkan siklus sensor VSS dan ISS.",
+        "Aki >= 12.4V, Suhu Mesin >= 60°C, RPM Idle 1.500 RPM"
+      ]
+    ]
+  },
+  "kode_kedipan_mil": {
+    "kolom": [
+      "Kedipan Honda",
+      "Kode Yamaha",
+      "Komponen",
+      "Gejala pada motor",
+      "Penyebab umum",
+      "Langkah perbaikan"
+    ],
+    "baris": [
+      [
+        "1 Kedipan",
+        "Kode 13 / 14",
+        "Sensor MAP (Manifold Absolute Pressure)",
+        "Mesin susah langsam, brebet saat akselerasi awal, konsumsi bensin boros.",
+        "Selang vakum sensor MAP terlepas/retak, soket kotor, atau sensor MAP rusak.",
+        "Cek selang vakum & soket MAP, ganti sensor jika rusak, lalu Reset ECU."
+      ],
+      [
+        "7 Kedipan",
+        "Kode 21",
+        "Sensor EOT / ECT (Suhu Oli / Coolant)",
+        "Mesin susah hidup saat pagi hari, kipas radiator tidak berputar atau menyala terus.",
+        "Kabel sensor EOT/ECT putus digigit tikus, soket berjamur, atau elemen sensor rusak.",
+        "Sambung/ganti kabel atau sensor EOT/ECT, kemudian hapus memori error ECU."
+      ],
+      [
+        "8 Kedipan",
+        "Kode 15",
+        "Sensor TP / TPS (Throttle Position Sensor)",
+        "Tarikan brebet pada bukaan gas tertentu (nyendat), RPM tidak stabil saat gas dibuka.",
+        "Jalur karbon potensiometer TPS aus, soket longgar, atau posisi TPS bergeser.",
+        "Bersihkan throttle body, ganti sensor TPS, wajib lakukan Reset TP & Reset ECU."
+      ],
+      [
+        "9 Kedipan",
+        "Kode 22",
+        "Sensor IAT (Intake Air Temperature)",
+        "Tarikan terasa berat saat kondisi cuaca panas/siang hari, campuran bensin kurang pas.",
+        "Kabel sensor suhu udara masuk (di box filter/throttle body) putus atau soket lepas.",
+        "Periksa soket & kabel sensor IAT di box filter udara, lalu Reset ECU."
+      ],
+      [
+        "12 Kedipan",
+        "Kode 39",
+        "Injektor (Fuel Injector)",
+        "Mesin mati total tidak bisa hidup meski pengapian ada dan fuel pump berdengung.",
+        "Kabel injektor putus, soket lepas, atau lilitan solenoid injektor terbakar.",
+        "Ukur tahanan injektor (standar ~11-13 Ohm), perbaiki kabel/ganti injektor, Reset ECU."
+      ],
+      [
+        "21 Kedipan",
+        "Kode 24",
+        "Sensor O2 (Oxygen Sensor)",
+        "Konsumsi bensin sangat boros, busi cepat hitam pekat, bau bensin menyengat dari knalpot.",
+        "Kabel sensor O2 di leher knalpot putus/leleh atau ujung sensor tertutup kerak tebal.",
+        "Periksa kabel sensor O2, bersihkan atau ganti sensor O2 baru, lakukan Reset ECU."
+      ],
+      [
+        "29 Kedipan",
+        "Kode 37",
+        "Aktuator IACV / ISC (Idle Speed Control)",
+        "Langsam/idle tinggi terus (gerung) atau motor langsung mati saat gas ditutup.",
+        "Plunger katup ISC kotor penuh kerak karbon sehingga macet membuka/menutup.",
+        "Bongkar IACV/ISC, bersihkan dengan carb cleaner, rakit ulang, lakukan Reset ISC/ECU."
+      ],
+      [
+        "52 Kedipan",
+        "Kode 12",
+        "Sensor CKP (Crankshaft Position Sensor)",
+        "Motor mati mendadak saat jalan, starter elektrik (ACG) mati total tidak mau berputar.",
+        "Soket CKP di bawah dek berjamur/korslet terkena air, atau spul/sensor CKP putus.",
+        "Bersihkan soket CKP dengan contact cleaner, cek kabel, ganti sensor CKP, Reset ECU."
+      ],
+      [
+        "54 Kedipan",
+        "Kode 30",
+        "Bank Angle Sensor (Sensor Kemiringan)",
+        "Mesin mati total dan tidak bisa distarter setelah motor terjatuh.",
+        "Sensor kemiringan mendeteksi sudut jatuh > 60 derajat atau posisi pemasangan terbalik.",
+        "Tegakkan motor, matikan kunci kontak OFF selama 5 detik lalu ON kembali."
+      ],
+      [
+        "Tidak Berkedip (Mati)",
+        "Kode 46",
+        "Tegangan Pengisian / Aki Drop (< 11V)",
+        "Lampu MIL redup, starter tidak kuat, sistem injeksi gagal bekerja normal.",
+        "Aki soak/drop atau kiprok (regulator) tidak mengisi arus ke aki.",
+        "Cas/ganti aki, ukur voltase pengisian (13.8V - 14.5V), periksa kiprok & sekring."
+      ]
+    ]
+  }
+}

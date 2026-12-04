@@ -1,0 +1,419 @@
+{
+  "meta": {
+    "id": "kopling_manual",
+    "urutan": 4,
+    "nama": "Motor kopling manual (sport dan bebek kopling)",
+    "deskripsi": "Motor sport atau bebek dengan tuas kopling di setang dan oper gigi lewat pedal. Bisa berkarburator maupun injeksi.",
+    "label_solusi": "Solusi dan langkah perbaikan"
+  },
+  "gejala": [
+    {
+      "kode": "G01",
+      "deskripsi": "Putaran mesin (RPM) naik tinggi saat digas, tetapi laju motor lambat (kopling selip)",
+      "kategori": "Kopling Manual",
+      "cf_user": 0.95
+    },
+    {
+      "kode": "G02",
+      "deskripsi": "Tenaga motor terasa sangat loyo saat menanjak atau berboncengan di gigi tinggi",
+      "kategori": "Kopling Manual",
+      "cf_user": 0.9
+    },
+    {
+      "kode": "G03",
+      "deskripsi": "Gigi persneling terasa keras dioper dan berbunyi “jedug” kasar saat masuk gigi 1",
+      "kategori": "Setelan & Kopling",
+      "cf_user": 0.9
+    },
+    {
+      "kode": "G04",
+      "deskripsi": "Motor tetap merayap maju meski tuas kopling sudah ditarik penuh",
+      "kategori": "Setelan & Kopling",
+      "cf_user": 0.95
+    },
+    {
+      "kode": "G05",
+      "deskripsi": "Tuas kopling terasa sangat berat/seret saat ditarik dan lambat kembali saat dilepas",
+      "kategori": "Kabel Kopling",
+      "cf_user": 0.95
+    },
+    {
+      "kode": "G06",
+      "deskripsi": "Terdengar suara kasar “klotok-klotok” di bak kopling saat netral yang hilang jika kopling ditarik",
+      "kategori": "Rumah Kopling",
+      "cf_user": 0.9
+    },
+    {
+      "kode": "G07",
+      "deskripsi": "Terasa getaran hebat (gredek) saat melepas tuas kopling di gigi 1",
+      "kategori": "Rumah & Kampas Kopling",
+      "cf_user": 0.85
+    },
+    {
+      "kode": "G08",
+      "deskripsi": "Sangat sulit mencari posisi gigi Netral saat mesin menyala dalam kondisi berhenti",
+      "kategori": "Transmisi & Kopling",
+      "cf_user": 0.85
+    },
+    {
+      "kode": "G09",
+      "deskripsi": "Gigi persneling sering lompat sendiri ke netral atau turun gigi saat akselerasi",
+      "kategori": "Gearbox / Rasio",
+      "cf_user": 0.9
+    },
+    {
+      "kode": "G10",
+      "deskripsi": "Terdengar suara berisik kemlotok dari rantai dan tarikan menyentak saat buka-tutup gas",
+      "kategori": "Penggerak Akhir",
+      "cf_user": 0.9
+    },
+    {
+      "kode": "G11",
+      "deskripsi": "Mesin sering mati mendadak saat tuas kopling ditarik penuh menjelang berhenti",
+      "kategori": "Bahan Bakar & Langsam",
+      "cf_user": 0.85
+    },
+    {
+      "kode": "G12",
+      "deskripsi": "Mesin brebet / tersendat-sendat pada putaran menengah hingga RPM tinggi",
+      "kategori": "Bahan Bakar & Pengapian",
+      "cf_user": 0.85
+    },
+    {
+      "kode": "G13",
+      "deskripsi": "Knalpot mengeluarkan letupan (“nembak”) saat melakukan engine brake (turun gigi)",
+      "kategori": "Pengapian & Gas Buang",
+      "cf_user": 0.8
+    },
+    {
+      "kode": "G14",
+      "deskripsi": "Knalpot mengeluarkan asap putih pekat dan volume oli mesin cepat habis",
+      "kategori": "Kompresi Mesin",
+      "cf_user": 0.95
+    }
+  ],
+  "kerusakan": [
+    {
+      "kode": "K01",
+      "nama": "Kampas Kopling Manual Aus / Gosong",
+      "subsistem": "Sistem Kopling Manual",
+      "ciri_umum": "RPM mesin naik tinggi saat digas namun akselerasi motor lambat (kopling selip), tenaga menanjak loyo, bau gosong dari bak kopling, oli cepat hitam.",
+      "solusi": "Bongkar bak kopling kanan, ganti satu set kampas kopling (friction plate), bersihkan sisa gram/kerak oli, dan ganti oli mesin baru.",
+      "biaya": "Rp 160.000 - Rp 380.000",
+      "urgensi": "Tinggi"
+    },
+    {
+      "kode": "K02",
+      "nama": "Per Kopling Lemah / Patah & Pelat Gesek Melengkung",
+      "subsistem": "Sistem Kopling Manual",
+      "ciri_umum": "Kopling selip pada putaran tinggi (RPM atas), tuas kopling terasa terlalu lembek/enteng, atau kopling tidak bebas sempurna saat ditarik penuh.",
+      "solusi": "Ukur panjang bebas per kopling (ganti satu set jika di bawah batas servis) dan periksa kerataan pelat besi kopling (clutch plate) di atas kaca rata.",
+      "biaya": "Rp 110.000 - Rp 260.000",
+      "urgensi": "Sedang"
+    },
+    {
+      "kode": "K03",
+      "nama": "Setelan Jarak Main Bebas (Free Play) Kopling Tidak Tepat",
+      "subsistem": "Sistem Kopling Manual",
+      "ciri_umum": "Gigi persneling keras dioper dan bunyi “jedug” saat masuk gigi 1 (terlalu kendor), atau kopling selip terus menerus (terlalu kencang tanpa jarak bebas).",
+      "solusi": "Atur mur penyetel di pangkal tuas kopling setang dan baut penyetel di bak mesin hingga jarak main bebas ujung tuas kopling mencapai 10 - 20 mm.",
+      "biaya": "Rp 15.000 - Rp 35.000 (Jasa Setel)",
+      "urgensi": "Sedang"
+    },
+    {
+      "kode": "K04",
+      "nama": "Kabel Kopling Seret / Karatan / Putus Serabut",
+      "subsistem": "Kontrol Kopling",
+      "ciri_umum": "Tuas kopling terasa sangat berat dan kasar saat ditarik, tuas tidak mau membalik cepat saat dilepas, atau kopling nyangkut.",
+      "solusi": "Lepas kabel kopling, lumasi bagian dalam selongsong dengan pelumas kabel/oli encer, atau ganti kabel kopling original jika sudah berserabut.",
+      "biaya": "Rp 45.000 - Rp 110.000",
+      "urgensi": "Tinggi"
+    },
+    {
+      "kode": "K05",
+      "nama": "Rumah Kopling (Clutch Housing) Aus / Berlekuk",
+      "subsistem": "Sistem Kopling Manual",
+      "ciri_umum": "Muncul getaran kasar (gredek) saat melepas tuas kopling di gigi 1, terdengar suara “klotok-klotok” dari bak kopling saat netral yang hilang ketika tuas kopling ditarik.",
+      "solusi": "Periksa alur rumah kopling dan karet damper rumah kopling; ratakan lekukan ringan dengan kikir halus, ganti karet damper kopling, atau ganti rumah kopling.",
+      "biaya": "Rp 180.000 - Rp 450.000",
+      "urgensi": "Sedang"
+    },
+    {
+      "kode": "K06",
+      "nama": "As Operan Gigi / Shift Fork / Bintang Shift Drum Aus",
+      "subsistem": "Transmisi Rasio (Gearbox)",
+      "ciri_umum": "Persneling keras dipindah, susah mencari posisi Netral saat mesin hidup, atau gigi sering lompat sendiri ke netral saat akselerasi.",
+      "solusi": "Periksa stut/pushrod kopling terlebih dahulu; jika kopling bebas normal namun gigi tetap lompat, bongkar mesin untuk mengecek shift fork (garpu pemindah) dan shift drum.",
+      "biaya": "Rp 250.000 - Rp 650.000",
+      "urgensi": "Tinggi"
+    },
+    {
+      "kode": "K07",
+      "nama": "Rantai Roda & Gir Set Aus / Kendor / Tidak Sejajar",
+      "subsistem": "Penggerak Akhir (Final Drive)",
+      "ciri_umum": "Suara berisik kemlotok dari area rantai, tarikan menyentak-nyentak saat buka-tutup gas, rantai cepat kendor meski baru disetel.",
+      "solusi": "Setel kekencangan rantai (jarak main bebas 20-30 mm), pastikan garis indikator swingarm kiri-kanan simetris, atau ganti satu set gir & rantai (terutama tipe O-ring/X-ring).",
+      "biaya": "Rp 180.000 - Rp 420.000",
+      "urgensi": "Sedang"
+    },
+    {
+      "kode": "K08",
+      "nama": "Sistem Bahan Bakar (Throttle Body / Karburator & Injektor) Kotor",
+      "subsistem": "Sistem Bahan Bakar",
+      "ciri_umum": "Mesin brebet pada putaran menengah hingga tinggi, RPM langsam tidak stabil, mesin sering mati mendadak saat tuas kopling ditarik penuh di lampu merah.",
+      "solusi": "Bersihkan throttle body & injektor (atau pilot/main jet pada tipe karburator), ganti filter udara, dan lakukan Reset TPS / penyetelan sekrup udara.",
+      "biaya": "Rp 75.000 - Rp 180.000",
+      "urgensi": "Sedang"
+    },
+    {
+      "kode": "K09",
+      "nama": "Pengapian Lemah (Busi / Koil / Kiprok / Aki Drop)",
+      "subsistem": "Sistem Pengapian & Kelistrikan",
+      "ciri_umum": "Mesin susah hidup, brebet saat RPM tinggi, knalpot meletup-letup (“nembak”) saat deselerasi (engine brake), atau lampu indikator MIL berkedip (pada motor injeksi).",
+      "solusi": "Ganti busi baru (cek kode panas busi), ukur tegangan aki & pengisian kiprok (13.8V - 14.5V), serta cek soket koil dan sensor pengapian.",
+      "biaya": "Rp 35.000 - Rp 300.000",
+      "urgensi": "Tinggi"
+    },
+    {
+      "kode": "K10",
+      "nama": "Kompresi Bocor (Ring Piston Aus / Celah Klep Rapat / Seal Klep)",
+      "subsistem": "Mesin & Kepala Silinder",
+      "ciri_umum": "Tenaga mesin drop di semua gigi, knalpot mengeluarkan asap putih, oli mesin cepat berkurang, atau mesin susah hidup saat panas/dingin.",
+      "solusi": "Setel ulang celah klep (IN & EX) sesuai standar pabrik; jika masih berasap putih dan kompresi rendah, lakukan penggantian ring piston, piston, dan seal klep.",
+      "biaya": "Rp 350.000 - Rp 850.000",
+      "urgensi": "Tinggi"
+    }
+  ],
+  "aturan": [
+    {
+      "id": "R01",
+      "kerusakan": "K01",
+      "gejala": "G01",
+      "mb": 0.95,
+      "md": 0.02
+    },
+    {
+      "id": "R02",
+      "kerusakan": "K01",
+      "gejala": "G02",
+      "mb": 0.9,
+      "md": 0.05
+    },
+    {
+      "id": "R03",
+      "kerusakan": "K01",
+      "gejala": "G07",
+      "mb": 0.7,
+      "md": 0.1
+    },
+    {
+      "id": "R04",
+      "kerusakan": "K02",
+      "gejala": "G01",
+      "mb": 0.85,
+      "md": 0.05
+    },
+    {
+      "id": "R05",
+      "kerusakan": "K02",
+      "gejala": "G04",
+      "mb": 0.8,
+      "md": 0.05
+    },
+    {
+      "id": "R06",
+      "kerusakan": "K02",
+      "gejala": "G08",
+      "mb": 0.75,
+      "md": 0.1
+    },
+    {
+      "id": "R07",
+      "kerusakan": "K03",
+      "gejala": "G01",
+      "mb": 0.75,
+      "md": 0.1
+    },
+    {
+      "id": "R08",
+      "kerusakan": "K03",
+      "gejala": "G03",
+      "mb": 0.95,
+      "md": 0.02
+    },
+    {
+      "id": "R09",
+      "kerusakan": "K03",
+      "gejala": "G04",
+      "mb": 0.9,
+      "md": 0.05
+    },
+    {
+      "id": "R10",
+      "kerusakan": "K03",
+      "gejala": "G08",
+      "mb": 0.85,
+      "md": 0.05
+    },
+    {
+      "id": "R11",
+      "kerusakan": "K04",
+      "gejala": "G03",
+      "mb": 0.75,
+      "md": 0.1
+    },
+    {
+      "id": "R12",
+      "kerusakan": "K04",
+      "gejala": "G05",
+      "mb": 0.98,
+      "md": 0.02
+    },
+    {
+      "id": "R13",
+      "kerusakan": "K05",
+      "gejala": "G06",
+      "mb": 0.95,
+      "md": 0.02
+    },
+    {
+      "id": "R14",
+      "kerusakan": "K05",
+      "gejala": "G07",
+      "mb": 0.9,
+      "md": 0.05
+    },
+    {
+      "id": "R15",
+      "kerusakan": "K06",
+      "gejala": "G03",
+      "mb": 0.75,
+      "md": 0.1
+    },
+    {
+      "id": "R16",
+      "kerusakan": "K06",
+      "gejala": "G08",
+      "mb": 0.8,
+      "md": 0.05
+    },
+    {
+      "id": "R17",
+      "kerusakan": "K06",
+      "gejala": "G09",
+      "mb": 0.95,
+      "md": 0.02
+    },
+    {
+      "id": "R18",
+      "kerusakan": "K07",
+      "gejala": "G10",
+      "mb": 0.98,
+      "md": 0.02
+    },
+    {
+      "id": "R19",
+      "kerusakan": "K08",
+      "gejala": "G11",
+      "mb": 0.95,
+      "md": 0.02
+    },
+    {
+      "id": "R20",
+      "kerusakan": "K08",
+      "gejala": "G12",
+      "mb": 0.85,
+      "md": 0.05
+    },
+    {
+      "id": "R21",
+      "kerusakan": "K09",
+      "gejala": "G12",
+      "mb": 0.85,
+      "md": 0.05
+    },
+    {
+      "id": "R22",
+      "kerusakan": "K09",
+      "gejala": "G13",
+      "mb": 0.95,
+      "md": 0.02
+    },
+    {
+      "id": "R23",
+      "kerusakan": "K10",
+      "gejala": "G02",
+      "mb": 0.75,
+      "md": 0.1
+    },
+    {
+      "id": "R24",
+      "kerusakan": "K10",
+      "gejala": "G14",
+      "mb": 0.98,
+      "md": 0.02
+    }
+  ],
+  "panduan": {
+    "judul": "Panduan setting dan penyetelan kopling",
+    "catatan": "Penyetelan jarak main bebas (free play) kopling, rantai, celah klep, serta standar komponen kopling manual agar perpindahan gigi halus dan bebas selip.",
+    "kolom": [
+      "No",
+      "Parameter atau komponen",
+      "Gejala jika setelan salah",
+      "Alat",
+      "Prosedur penyetelan dan pengecekan",
+      "Standar spesifikasi pabrik"
+    ],
+    "baris": [
+      [
+        1,
+        "Jarak Main Bebas Tuas Kopling (Clutch Lever Free Play)",
+        "Terlalu rapat (0 mm): Kampas kopling cepat habis & selip.\nTerlalu kendor (> 25 mm): Gigi keras dioper, bunyi “jedug”, motor merayap saat masuk gigi 1.",
+        "Tang kombinasi / kunci pas 10mm & 12mm (untuk setelan bawah di bak kopling).",
+        "1. Putar mur pengunci dan adjuster di pangkal handle kopling setang.\n2. Jika mentok, setel mur penahan kabel kopling di atas bak kopling kanan.\n3. Tarik ringan ujung tuas kopling hingga terasa mulai menahan beban per kopling, lalu ukur jarak gesernya.",
+        "Free Play ujung tuas kopling: 10 mm - 20 mm"
+      ],
+      [
+        2,
+        "Posisi Lengan Pembebas Kopling (Clutch Release Arm)",
+        "Tarikan tuas kopling terasa sangat berat meski kabel baru, atau daya ungkit stut kopling kurang maksimal.",
+        "Kunci ring/pas 10mm & 12mm.",
+        "1. Pastikan posisi tuas pembebas kopling (di bak mesin) membentuk sudut ~90 derajat terhadap tarikan kabel kopling saat tuas ditarik setengah.\n2. Geser posisi gigi gerigi (spline) tuas pembebas jika sudut terlalu miring.",
+        "Sudut efektif tuas pembebas: ~90° terhadap kabel"
+      ],
+      [
+        3,
+        "Ketebalan Kampas Kopling & Panjang Bebas Per Kopling",
+        "Kopling selip pada RPM tinggi, tarikan atas kosong, dan oli mesin cepat kotor penuh serbuk kampas.",
+        "Jangka sorong (Vernier Caliper), kunci T8, kunci mahkota (clutch nut wrench), dan kunci torsi.",
+        "1. Ukur ketebalan tiap keping kampas kopling di 4 sisi dengan jangka sorong.\n2. Ukur panjang bebas masing-masing per kopling (4 atau 5 buah).\n3. Rendam kampas kopling baru dalam oli mesin selama 15-30 menit sebelum dipasang.\n4. Kencangkan baut per kopling secara menyilang.",
+        "Tebal kampas min: >= 2.60 mm (Standar ~3.0 mm)\nPanjang per kopling min: >= 33.0 mm"
+      ],
+      [
+        4,
+        "Kekencangan Rantai Roda (Drive Chain Slack)",
+        "Suara rantai berisik memukul swingarm, tarikan awal menyentak keras saat melepas kopling, gir cepat runcing.",
+        "Kunci as roda (19mm/22mm) dan kunci pas 12mm/14mm.",
+        "1. Posisikan motor tegak di permukaan datar (gigi Netral).\n2. Kendurkan mur as roda belakang dan mur pengunci adjuster.\n3. Putar baut penyetel kiri dan kanan dengan jumlah putaran yang sama persis.\n4. Kencangkan as roda dan semprotkan chain lube.",
+        "Defleksi / jarak main bebas rantai: 20 mm - 30 mm"
+      ],
+      [
+        5,
+        "Celah Katup / Klep (SOHC / DOHC Shim & Tapet)",
+        "Mesin susah hidup, tenaga atas tertahan, atau terdengar suara “tik-tik” kasar dari head silinder.",
+        "Feeler gauge, kunci L / kunci T8, kunci ring 8/9mm (untuk tipe baut/tapet).",
+        "1. Pastikan mesin dalam kondisi dingin (< 35°C).\n2. Tepatkan tanda “T” magnet pada garis indikator (TMA kompresi).\n3. Ukur celah klep masuk (IN) dan buang (EX) menggunakan feeler gauge sesuai buku pedoman servis motor.",
+        "Motor Sport 150cc Umum:\nIN: 0.10 - 0.14 mm | EX: 0.15 - 0.20 mm"
+      ],
+      [
+        6,
+        "Putaran Langsam (Idle RPM) & Reset TPS (Jika Injeksi)",
+        "Mesin sering mati mendadak saat tuas kopling ditarik penuh di kemacetan atau saat downshift (turun gigi).",
+        "Obeng minus (-) / Scanner OBD2 / Jumper DLC.",
+        "1. Panaskan mesin hingga suhu kerja normal.\n2. Atur sekrup langsam (pada throttle body / karburator) hingga putaran mesin stabil.\n3. Jika motor injeksi brebet setelah servis throttle body, lakukan Reset TP / Reset ECU.",
+        "1.400 ± 100 RPM (Stabil saat kopling ditarik)"
+      ]
+    ]
+  }
+}

@@ -1,0 +1,297 @@
+[
+  {
+    "id": "T01",
+    "jenis": "karburator",
+    "nama": "Bensin menetes + bau bensin menyengat",
+    "gejala": [
+      "G08",
+      "G09"
+    ],
+    "harapan": "K03"
+  },
+  {
+    "id": "T02",
+    "jenis": "karburator",
+    "nama": "Suara desisan di karet intake",
+    "gejala": [
+      "G17"
+    ],
+    "harapan": "K05"
+  },
+  {
+    "id": "T03",
+    "jenis": "karburator",
+    "nama": "Rembesan oli atau gemuk di cover CVT",
+    "gejala": [
+      "G16"
+    ],
+    "harapan": "K09"
+  },
+  {
+    "id": "T04",
+    "jenis": "karburator",
+    "nama": "Getaran gredek + suara berdecit",
+    "gejala": [
+      "G11",
+      "G12"
+    ],
+    "harapan": "K08"
+  },
+  {
+    "id": "T05",
+    "jenis": "karburator",
+    "nama": "Suara klotok-klotok di bak CVT",
+    "gejala": [
+      "G13"
+    ],
+    "harapan": "K07"
+  },
+  {
+    "id": "T06",
+    "jenis": "karburator",
+    "nama": "Busi cepat menghitam",
+    "gejala": [
+      "G18"
+    ],
+    "harapan": "K10"
+  },
+  {
+    "id": "T07",
+    "jenis": "karburator",
+    "nama": "Motor tidak mau berjalan",
+    "gejala": [
+      "G15"
+    ],
+    "harapan": "K06"
+  },
+  {
+    "id": "T08",
+    "jenis": "karburator",
+    "nama": "Tidak ada gejala dipilih",
+    "gejala": [],
+    "harapan": null
+  },
+  {
+    "id": "T09",
+    "jenis": "injeksi",
+    "nama": "Suara dengung fuel pump lemah",
+    "gejala": [
+      "G08"
+    ],
+    "harapan": "K01"
+  },
+  {
+    "id": "T10",
+    "jenis": "injeksi",
+    "nama": "Mati mendadak + starter tidak merespons",
+    "gejala": [
+      "G03"
+    ],
+    "harapan": "K04"
+  },
+  {
+    "id": "T11",
+    "jenis": "injeksi",
+    "nama": "Aki lemah, klakson pelan",
+    "gejala": [
+      "G11"
+    ],
+    "harapan": "K08"
+  },
+  {
+    "id": "T12",
+    "jenis": "injeksi",
+    "nama": "Gredek + klotok-klotok di CVT",
+    "gejala": [
+      "G13",
+      "G14"
+    ],
+    "harapan": "K09"
+  },
+  {
+    "id": "T13",
+    "jenis": "injeksi",
+    "nama": "Mesin cepat panas, kipas error",
+    "gejala": [
+      "G10"
+    ],
+    "harapan": "K05"
+  },
+  {
+    "id": "T14",
+    "jenis": "injeksi",
+    "nama": "Boros + knalpot pedih di mata",
+    "gejala": [
+      "G09"
+    ],
+    "harapan": "K06"
+  },
+  {
+    "id": "T15",
+    "jenis": "injeksi",
+    "nama": "Langsam tinggi + mati saat gas dilepas",
+    "gejala": [
+      "G04",
+      "G05"
+    ],
+    "harapan": "K07"
+  },
+  {
+    "id": "T16",
+    "jenis": "injeksi",
+    "nama": "Tidak ada gejala dipilih",
+    "gejala": [],
+    "harapan": null
+  },
+  {
+    "id": "T17",
+    "jenis": "bebek_tanpa_kopling",
+    "nama": "Menggerung tapi lambat + kick starter ngelos",
+    "gejala": [
+      "G01",
+      "G02"
+    ],
+    "harapan": "K01"
+  },
+  {
+    "id": "T18",
+    "jenis": "bebek_tanpa_kopling",
+    "nama": "Loncat atau mati saat masuk gigi 1",
+    "gejala": [
+      "G04"
+    ],
+    "harapan": "K03"
+  },
+  {
+    "id": "T19",
+    "jenis": "bebek_tanpa_kopling",
+    "nama": "Tuas persneling keras dan tidak balik netral",
+    "gejala": [
+      "G05"
+    ],
+    "harapan": "K04"
+  },
+  {
+    "id": "T20",
+    "jenis": "bebek_tanpa_kopling",
+    "nama": "Hentakan jedug di roda belakang",
+    "gejala": [
+      "G07"
+    ],
+    "harapan": "K06"
+  },
+  {
+    "id": "T21",
+    "jenis": "bebek_tanpa_kopling",
+    "nama": "Suara kemlotok dari rantai",
+    "gejala": [
+      "G08"
+    ],
+    "harapan": "K05"
+  },
+  {
+    "id": "T22",
+    "jenis": "bebek_tanpa_kopling",
+    "nama": "Asap putih tebal + oli cepat habis",
+    "gejala": [
+      "G13"
+    ],
+    "harapan": "K09"
+  },
+  {
+    "id": "T23",
+    "jenis": "bebek_tanpa_kopling",
+    "nama": "Suara gemericik di blok kiri",
+    "gejala": [
+      "G14"
+    ],
+    "harapan": "K10"
+  },
+  {
+    "id": "T24",
+    "jenis": "bebek_tanpa_kopling",
+    "nama": "Tidak ada gejala dipilih",
+    "gejala": [],
+    "harapan": null
+  },
+  {
+    "id": "T25",
+    "jenis": "kopling_manual",
+    "nama": "RPM naik tinggi tapi laju lambat + tenaga loyo",
+    "gejala": [
+      "G01",
+      "G02"
+    ],
+    "harapan": "K01"
+  },
+  {
+    "id": "T26",
+    "jenis": "kopling_manual",
+    "nama": "Motor merayap meski kopling ditarik penuh",
+    "gejala": [
+      "G04"
+    ],
+    "harapan": "K03"
+  },
+  {
+    "id": "T27",
+    "jenis": "kopling_manual",
+    "nama": "Tuas kopling berat dan seret",
+    "gejala": [
+      "G05"
+    ],
+    "harapan": "K04"
+  },
+  {
+    "id": "T28",
+    "jenis": "kopling_manual",
+    "nama": "Klotok-klotok di bak kopling saat netral",
+    "gejala": [
+      "G06"
+    ],
+    "harapan": "K05"
+  },
+  {
+    "id": "T29",
+    "jenis": "kopling_manual",
+    "nama": "Gigi sering lompat ke netral",
+    "gejala": [
+      "G09"
+    ],
+    "harapan": "K06"
+  },
+  {
+    "id": "T30",
+    "jenis": "kopling_manual",
+    "nama": "Rantai kemlotok dan tarikan menyentak",
+    "gejala": [
+      "G10"
+    ],
+    "harapan": "K07"
+  },
+  {
+    "id": "T31",
+    "jenis": "kopling_manual",
+    "nama": "Asap putih pekat + oli cepat habis",
+    "gejala": [
+      "G14"
+    ],
+    "harapan": "K10"
+  },
+  {
+    "id": "T32",
+    "jenis": "kopling_manual",
+    "nama": "Tidak ada gejala dipilih",
+    "gejala": [],
+    "harapan": null
+  },
+  {
+    "id": "T33",
+    "jenis": "karburator",
+    "nama": "Kode gejala tidak dikenal ditolak",
+    "gejala": [
+      "G99"
+    ],
+    "harapan": "INPUT_TIDAK_VALID"
+  }
+]
