@@ -1,76 +1,72 @@
-# Sistem Pakar Diagnosa Kerusakan Motor
+ Sistem Pakar Diagnosa Kerusakan Motor
 
-## 1. Judul, Deskripsi, dan Identitas
+ 1. Judul, Deskripsi, dan Identitas
+Aplikasi sistem pakar berbasis CLI (Python) untuk mendiagnosa kerusakan motor dari gejala yang dipilih pengguna. Pengguna memilih jenis motor lebih dulu, lalu gejala, dan sistem menampilkan kemungkinan kerusakan beserta tingkat keyakinan, alasan (aturan aktif), urgensi, estimasi biaya, dan solusi.
 
-Aplikasi sistem pakar berbasis CLI (Python) untuk mendiagnosa kerusakan motor dari gejala yang dipilih pengguna. Pengguna memilih **jenis motor** lebih dulu, lalu gejala, dan sistem menampilkan kemungkinan kerusakan beserta tingkat keyakinan, alasan (aturan aktif), urgensi, estimasi biaya, dan solusi.
-
-| | |
 |---|---|
 | Domain | Diagnosa kerusakan motor: matic karburator, matic injeksi, bebek tanpa kopling, kopling manual |
 | Metode | Forward Chaining + Certainty Factor (CF) |
-| Pembuat | **[Isi nama lengkap]** / **[Isi NIM]** |
+| Pembuat | [Isi nama lengkap] / [Isi NIM] |
 | Mata kuliah | Sistem Pakar |
 
-> **Disclaimer:** aplikasi ini bersifat edukatif dan hanya memberi perkiraan awal berdasarkan gejala. Bukan pengganti pemeriksaan mekanik, terutama untuk kerusakan yang menyangkut rem, kelistrikan, atau kebocoran bahan bakar.
+> Disclaimer: aplikasi ini bersifat edukatif dan hanya memberi perkiraan awal berdasarkan gejala. Bukan pengganti pemeriksaan mekanik, terutama untuk kerusakan yang menyangkut rem, kelistrikan, atau kebocoran bahan bakar.
 
-## 2. Teknologi dan Cara Menjalankan
-
-- Python 3.8 atau lebih baru. **Tidak ada dependensi pihak ketiga** (`requirements.txt` hanya berisi catatan).
+ 2. Teknologi dan Cara Menjalankan
+- Python 3.8 atau lebih baru. Tidak ada dependensi pihak ketiga (`requirements.txt` hanya berisi catatan).
 - Basis pengetahuan disimpan sebagai JSON, mesin inferensi dan antarmuka berupa modul Python terpisah.
 
 ```bash
-# 1. Masuk ke folder proyek
+ 1. Masuk ke folder proyek
 cd sistem-pakar-diagnosa-motor
 
-# 2a. Mode interaktif (menu jenis motor, lalu pilih gejala)
+ 2a. Mode interaktif (menu jenis motor, lalu pilih gejala)
 python -m app.main
 
-# 2b. Mode langsung (cocok untuk demo dan uji)
+ 2b. Mode langsung (cocok untuk demo dan uji)
 python -m app.main --jenis injeksi --gejala G08,G11
 
-# 3. Jalankan seluruh skenario uji
+ 3. Jalankan seluruh skenario uji
 python tests/run_tests.py
 ```
 
 Id jenis motor: `karburator`, `injeksi`, `bebek_tanpa_kopling`, `kopling_manual`. Pada mode interaktif, gejala dipilih dengan nomor urut atau kode, dipisah koma (contoh: `1, 3, G05`).
 
-### Struktur direktori
+ Struktur direktori
 
 ```text
 sistem-pakar-diagnosa-motor/
 ├── README.md
 ├── requirements.txt
-├── knowledge_base/                  # basis pengetahuan (gejala, kerusakan, aturan, bobot)
+├── knowledge_base/                   basis pengetahuan (gejala, kerusakan, aturan, bobot)
 │   ├── karburator.json
 │   ├── injeksi.json
 │   ├── bebek_tanpa_kopling.json
 │   └── kopling_manual.json
 ├── engine/
-│   ├── knowledge_loader.py          # memuat dan memvalidasi KB
-│   ├── inference_engine.py          # forward chaining + certainty factor
-│   └── explanation.py               # fitur penjelasan
+│   ├── knowledge_loader.py           memuat dan memvalidasi KB
+│   ├── inference_engine.py           forward chaining + certainty factor
+│   └── explanation.py                fitur penjelasan
 ├── app/
-│   └── main.py                      # antarmuka CLI
+│   └── main.py                       antarmuka CLI
 └── tests/
-    ├── test_cases.json              # 33 skenario uji
-    └── run_tests.py                 # penjalan uji, keluaran tabel Markdown
+    ├── test_cases.json               33 skenario uji
+    └── run_tests.py                  penjalan uji, keluaran tabel Markdown
 ```
 
-Pemisahan tanggung jawab: **data** di `knowledge_base/`, **penalaran** di `engine/`, **antarmuka** di `app/`. Menambah jenis motor baru cukup dengan menambah satu berkas JSON.
+Pemisahan tanggung jawab: data di `knowledge_base/`, penalaran di `engine/`, antarmuka di `app/`. Menambah jenis motor baru cukup dengan menambah satu berkas JSON.
 
-## 3. Basis Pengetahuan (Knowledge Base)
+ 3. Basis Pengetahuan (Knowledge Base)
+Sumber rujukan: pengetahuan disusun dalam tabel pakar (gejala, kerusakan, aturan, nilai MB/MD) lalu dipindahkan ke JSON. Rujukan: [isi rujukan, misalnya buku manual servis pabrikan, wawancara mekanik, atau jurnal].
 
-**Sumber rujukan:** pengetahuan disusun dalam tabel pakar (gejala, kerusakan, aturan, nilai MB/MD) lalu dipindahkan ke JSON. Rujukan: **[isi rujukan, misalnya buku manual servis pabrikan, wawancara mekanik, atau jurnal]**.
+Setiap berkas KB berisi `meta`, `gejala` (kode, deskripsi, kategori, CF user), `kerusakan` (kode, nama, subsistem, ciri umum, solusi, biaya, urgensi), dan `aturan` (id, gejala, kerusakan, MB, MD). Teks solusi lengkap ada di berkas JSON.
 
-Setiap berkas KB berisi `meta`, `gejala` (kode, deskripsi, kategori, **CF user**), `kerusakan` (kode, nama, subsistem, ciri umum, solusi, biaya, urgensi), dan `aturan` (id, gejala, kerusakan, **MB**, **MD**). Teks solusi lengkap ada di berkas JSON.
+Validasi konsistensi (`validasi()` di `knowledge_loader.py`, otomatis saat KB dimuat): kode gejala/kerusakan/aturan unik; aturan hanya merujuk kode yang ada; berlaku 0 ≤ MD ≤ MB ≤ 1 dan CF user dalam (0, 1]; tidak ada pasangan (gejala, kerusakan) ganda; setiap kerusakan punya minimal satu aturan. KB yang melanggar akan ditolak dengan pesan galat, sehingga basis pengetahuan bebas konflik dan duplikasi.
 
-**Validasi konsistensi** (`validasi()` di `knowledge_loader.py`, otomatis saat KB dimuat): kode gejala/kerusakan/aturan unik; aturan hanya merujuk kode yang ada; berlaku 0 ≤ MD ≤ MB ≤ 1 dan CF user dalam (0, 1]; tidak ada pasangan (gejala, kerusakan) ganda; setiap kerusakan punya minimal satu aturan. KB yang melanggar akan ditolak dengan pesan galat, sehingga basis pengetahuan bebas konflik dan duplikasi.
-
-### 3.1 Motor matic karburator
+ 3.1 Motor matic karburator
 
 Berkas: `knowledge_base/karburator.json` · 18 gejala · 10 kerusakan · 37 aturan
 
-**Gejala**
+Gejala
 
 | Kode | Gejala | Kategori | CF user |
 |---|---|---|---|
@@ -93,7 +89,7 @@ Berkas: `knowledge_base/karburator.json` · 18 gejala · 10 kerusakan · 37 atur
 | G17 | Terdengar suara desisan udara halus di sekitar karet intake karburator | Bahan Bakar | 0,85 |
 | G18 | Busi cepat menghitam / basah atau percikan api busi kecil/merah | Pengapian & Gas Buang | 0,90 |
 
-**Kerusakan (hipotesis)**
+Kerusakan (hipotesis)
 
 | Kode | Kerusakan | Subsistem | Urgensi | Estimasi biaya |
 |---|---|---|---|---|
@@ -108,7 +104,7 @@ Berkas: `knowledge_base/karburator.json` · 18 gejala · 10 kerusakan · 37 atur
 | K09 | Seal Kruk As / Seal Pulley CVT Bocor | Transmisi CVT & Mesin | Tinggi | Rp 75.000 - Rp 160.000 |
 | K10 | Busi Mati / Kotor / Pengapian Lemah (Koil/CDI) | Sistem Pengapian | Tinggi | Rp 25.000 - Rp 250.000 |
 
-**Aturan IF–THEN**
+Aturan IF–THEN
 
 | Aturan | IF (gejala) | THEN (kerusakan) | MB | MD | CF pakar |
 |---|---|---|---|---|---|
@@ -150,11 +146,11 @@ Berkas: `knowledge_base/karburator.json` · 18 gejala · 10 kerusakan · 37 atur
 | R36 | G10 Knalpot mengeluarkan letupan / suara “nembak-nembak” saat gas ditutup | K10 Busi Mati / Kotor / Pengapian Lemah (Koil/CDI) | 0,85 | 0,05 | 0,80 |
 | R37 | G18 Busi cepat menghitam / basah atau percikan api busi kecil/merah | K10 Busi Mati / Kotor / Pengapian Lemah (Koil/CDI) | 0,98 | 0,02 | 0,96 |
 
-### 3.2 Motor matic injeksi (EFI)
+ 3.2 Motor matic injeksi (EFI)
 
 Berkas: `knowledge_base/injeksi.json` · 14 gejala · 10 kerusakan · 30 aturan
 
-**Gejala**
+Gejala
 
 | Kode | Gejala | Kategori | CF user |
 |---|---|---|---|
@@ -173,7 +169,7 @@ Berkas: `knowledge_base/injeksi.json` · 14 gejala · 10 kerusakan · 30 aturan
 | G13 | Terasa getaran kasar (gredek) atau suara berdecit dari bak CVT saat tarikan awal | Transmisi CVT | 0,90 |
 | G14 | Muncul suara klotok-klotok dari area CVT saat mesin langsam | Transmisi CVT | 0,85 |
 
-**Kerusakan (hipotesis)**
+Kerusakan (hipotesis)
 
 | Kode | Kerusakan | Subsistem | Urgensi | Estimasi biaya |
 |---|---|---|---|---|
@@ -188,7 +184,7 @@ Berkas: `knowledge_base/injeksi.json` · 14 gejala · 10 kerusakan · 30 aturan
 | K09 | V-Belt Aus / Roller Peyang / Kampas Ganda Gredek | Transmisi CVT | Sedang | Rp 150.000 - Rp 450.000 |
 | K10 | ECU (Engine Control Unit) Error / Parameter AFR Melenceng | Otak Manajemen Mesin (ECU) | Tinggi | Rp 50.000 - Rp 150.000 (Jasa Reset) |
 
-**Aturan IF–THEN**
+Aturan IF–THEN
 
 | Aturan | IF (gejala) | THEN (kerusakan) | MB | MD | CF pakar |
 |---|---|---|---|---|---|
@@ -225,11 +221,11 @@ Berkas: `knowledge_base/injeksi.json` · 14 gejala · 10 kerusakan · 30 aturan
 
 Data pendukung di berkas JSON (tidak dipakai inferensi, hanya referensi): tabel kode kedipan MIL (`kode_kedipan_mil`) dan “Panduan setting dan reset ECU” (`panduan`).
 
-### 3.3 Motor bebek (tanpa kopling)
+ 3.3 Motor bebek (tanpa kopling)
 
 Berkas: `knowledge_base/bebek_tanpa_kopling.json` · 14 gejala · 10 kerusakan · 23 aturan
 
-**Gejala**
+Gejala
 
 | Kode | Gejala | Kategori | CF user |
 |---|---|---|---|
@@ -248,7 +244,7 @@ Berkas: `knowledge_base/bebek_tanpa_kopling.json` · 14 gejala · 10 kerusakan �
 | G13 | Knalpot mengeluarkan asap putih tebal dan volume oli mesin cepat menyusut | Kompresi Mesin | 0,95 |
 | G14 | Terdengar suara berisik gemericik kasar dari blok mesin bagian kiri | Mekanisme Katup | 0,90 |
 
-**Kerusakan (hipotesis)**
+Kerusakan (hipotesis)
 
 | Kode | Kerusakan | Subsistem | Urgensi | Estimasi biaya |
 |---|---|---|---|---|
@@ -263,7 +259,7 @@ Berkas: `knowledge_base/bebek_tanpa_kopling.json` · 14 gejala · 10 kerusakan �
 | K09 | Ring Piston Aus / Silinder Baret / Seal Klep Bocor | Kompresi & Ruang Bakar | Tinggi | Rp 350.000 - Rp 750.000 |
 | K10 | Rantai Keteng (Cam Chain) Kendor / Tensioner Lemah | Mekanisme Katup (Head Silinder) | Sedang | Rp 140.000 - Rp 300.000 |
 
-**Aturan IF–THEN**
+Aturan IF–THEN
 
 | Aturan | IF (gejala) | THEN (kerusakan) | MB | MD | CF pakar |
 |---|---|---|---|---|---|
@@ -293,11 +289,11 @@ Berkas: `knowledge_base/bebek_tanpa_kopling.json` · 14 gejala · 10 kerusakan �
 
 Data pendukung di berkas JSON (tidak dipakai inferensi, hanya referensi): “Panduan penyetelan teknis” (`panduan`).
 
-### 3.4 Motor kopling manual (sport dan bebek kopling)
+ 3.4 Motor kopling manual (sport dan bebek kopling)
 
 Berkas: `knowledge_base/kopling_manual.json` · 14 gejala · 10 kerusakan · 24 aturan
 
-**Gejala**
+Gejala
 
 | Kode | Gejala | Kategori | CF user |
 |---|---|---|---|
@@ -316,7 +312,7 @@ Berkas: `knowledge_base/kopling_manual.json` · 14 gejala · 10 kerusakan · 24 
 | G13 | Knalpot mengeluarkan letupan (“nembak”) saat melakukan engine brake (turun gigi) | Pengapian & Gas Buang | 0,80 |
 | G14 | Knalpot mengeluarkan asap putih pekat dan volume oli mesin cepat habis | Kompresi Mesin | 0,95 |
 
-**Kerusakan (hipotesis)**
+Kerusakan (hipotesis)
 
 | Kode | Kerusakan | Subsistem | Urgensi | Estimasi biaya |
 |---|---|---|---|---|
@@ -331,7 +327,7 @@ Berkas: `knowledge_base/kopling_manual.json` · 14 gejala · 10 kerusakan · 24 
 | K09 | Pengapian Lemah (Busi / Koil / Kiprok / Aki Drop) | Sistem Pengapian & Kelistrikan | Tinggi | Rp 35.000 - Rp 300.000 |
 | K10 | Kompresi Bocor (Ring Piston Aus / Celah Klep Rapat / Seal Klep) | Mesin & Kepala Silinder | Tinggi | Rp 350.000 - Rp 850.000 |
 
-**Aturan IF–THEN**
+Aturan IF–THEN
 
 | Aturan | IF (gejala) | THEN (kerusakan) | MB | MD | CF pakar |
 |---|---|---|---|---|---|
@@ -362,9 +358,9 @@ Berkas: `knowledge_base/kopling_manual.json` · 14 gejala · 10 kerusakan · 24 
 
 Data pendukung di berkas JSON (tidak dipakai inferensi, hanya referensi): “Panduan setting dan penyetelan kopling” (`panduan`).
 
-## 4. Metode Inferensi dan Contoh Perhitungan
+ 4. Metode Inferensi dan Contoh Perhitungan
 
-**Forward Chaining** dimulai dari fakta (gejala yang dipilih), menembakkan semua aturan yang premisnya terpenuhi, lalu menyimpulkan kerusakan. **Certainty Factor** dipakai untuk mengukur keyakinan:
+Forward Chaining dimulai dari fakta (gejala yang dipilih), menembakkan semua aturan yang premisnya terpenuhi, lalu menyimpulkan kerusakan. Certainty Factor dipakai untuk mengukur keyakinan:
 
 | Langkah | Rumus |
 |---|---|
@@ -375,23 +371,23 @@ Data pendukung di berkas JSON (tidak dipakai inferensi, hanya referensi): “Pan
 
 Kode: `forward_chaining()` dan `diagnosa()` di `engine/inference_engine.py`.
 
-### Contoh perhitungan langkah demi langkah
+ Contoh perhitungan langkah demi langkah
 
-Kasus: motor matic karburator dengan gejala **G08** dan **G09**. Hipotesis yang terpicu: **K03 Jarum Pelampung / Pelampung Karburator Rusak**.
+Kasus: motor matic karburator dengan gejala G08 dan G09. Hipotesis yang terpicu: K03 Jarum Pelampung / Pelampung Karburator Rusak.
 
 1. Fakta awal: {G08, G09}.
 2. Forward chaining menembakkan dua aturan untuk K03:
-   - **R10** (JIKA G08 “Bensin menetes / banjir dari selang pembuangan bawah karburator”): MB = 0,98, MD = 0,02 → CF pakar = 0,98 − 0,02 = **0,960**; CF user = 0,95 → CF tunggal = 0,960 × 0,95 = **0,9120**
-   - **R11** (JIKA G09 “Tercium bau bensin menyengat di sekitar area mesin / karburator”): MB = 0,90, MD = 0,05 → CF pakar = 0,90 − 0,05 = **0,850**; CF user = 0,80 → CF tunggal = 0,850 × 0,80 = **0,6800**
+   - R10 (JIKA G08 “Bensin menetes / banjir dari selang pembuangan bawah karburator”): MB = 0,98, MD = 0,02 → CF pakar = 0,98 − 0,02 = 0,960; CF user = 0,95 → CF tunggal = 0,960 × 0,95 = 0,9120
+   - R11 (JIKA G09 “Tercium bau bensin menyengat di sekitar area mesin / karburator”): MB = 0,90, MD = 0,05 → CF pakar = 0,90 − 0,05 = 0,850; CF user = 0,80 → CF tunggal = 0,850 × 0,80 = 0,6800
 3. Kombinasi CF (aturan pertama menjadi CF awal):
    - CF kombinasi setelah R10 = 0,9120
-   - CF kombinasi setelah R11 = 0,9120 + 0,6800 × (1 − 0,9120) = **0,9718**
-4. CF akhir K03 = **0,9718** (≈ 0,97), masuk kategori **Sangat mungkin (tinggi)** karena ≥ 0,75.
+   - CF kombinasi setelah R11 = 0,9120 + 0,6800 × (1 − 0,9120) = 0,9718
+4. CF akhir K03 = 0,9718 (≈ 0,97), masuk kategori Sangat mungkin (tinggi) karena ≥ 0,75.
 5. Kerusakan lain yang punya aturan aktif dihitung dengan cara yang sama, lalu semua diurutkan dari CF terbesar.
 
-## 5. Fitur Penjelasan (Explanation Facility)
+ 5. Fitur Penjelasan (Explanation Facility)
 
-`engine/explanation.py` menyusun penjelasan dari jejak yang dicatat mesin inferensi (`AturanAktif`). Penjelasan memuat: **fakta** yang dipakai, **diagnosa utama** dengan CF dan tingkatnya, **aturan aktif (fired rules)** beserta CF pakar, CF user, CF tunggal, dan CF kombinasi tiap langkah, serta **kemungkinan lain** dengan jumlah aturan aktif dibanding total aturannya.
+`engine/explanation.py` menyusun penjelasan dari jejak yang dicatat mesin inferensi (`AturanAktif`). Penjelasan memuat: fakta yang dipakai, diagnosa utama dengan CF dan tingkatnya, aturan aktif (fired rules) beserta CF pakar, CF user, CF tunggal, dan CF kombinasi tiap langkah, serta kemungkinan lain dengan jumlah aturan aktif dibanding total aturannya.
 
 Keluaran nyata untuk `python -m app.main --jenis karburator --gejala G08,G09`:
 
@@ -419,9 +415,9 @@ Catatan: hasil hanya perkiraan awal (edukatif). Pemeriksaan akhir tetap oleh mek
 ======================================================================
 ```
 
-## 6. Skenario Pengujian
+ 6. Skenario Pengujian
 
-Tabel berikut adalah 10 dari 33 kasus di `tests/test_cases.json` (4 jenis motor, kasus tanpa gejala, dan input tidak valid). Kolom “Hasil aplikasi” adalah keluaran nyata dari `python tests/run_tests.py`. Semua 33 kasus berstatus **Sesuai**.
+Tabel berikut adalah 10 dari 33 kasus di `tests/test_cases.json` (4 jenis motor, kasus tanpa gejala, dan input tidak valid). Kolom “Hasil aplikasi” adalah keluaran nyata dari `python tests/run_tests.py`. Semua 33 kasus berstatus Sesuai.
 
 | ID | Jenis motor | Gejala (input) | Hasil diharapkan | Hasil aplikasi | Status |
 |---|---|---|---|---|---|
@@ -436,7 +432,7 @@ Tabel berikut adalah 10 dari 33 kasus di `tests/test_cases.json` (4 jenis motor,
 | T28 | Motor kopling manual (sport dan bebek kopling) | G06 | K05 Rumah Kopling (Clutch Housing) Aus / Berlekuk | K05 Rumah Kopling (Clutch Housing) Aus / Berlekuk (CF 0,84) | Sesuai |
 | T33 | Motor matic karburator | G99 | Input ditolak | Input ditolak (kode gejala tidak dikenal) | Sesuai |
 
-## 7. Penanganan Input dan Error
+ 7. Penanganan Input dan Error
 
 | Situasi | Perilaku |
 |---|---|
@@ -446,9 +442,4 @@ Tabel berikut adalah 10 dari 33 kasus di `tests/test_cases.json` (4 jenis motor,
 | Gejala ganda | Digabung otomatis (duplikat dibuang) |
 | Berkas KB rusak atau tidak konsisten | `KnowledgeBaseError` dengan pesan rinci, kode keluar 2 |
 | Ctrl+C / EOF | Keluar dengan pesan “Dibatalkan.” |
-#   S I S T E M - P A K A R - K E N D A R A A N - R O D A - 2  
- #   S I S T E M - P A K A R - K E N D A R A A N - R O D A - 2  
- #   S I S T E M - P A K A R - K E N D A R A A N - R O D A - 2  
- #   S I S T E M - P A K A R - K E N D A R A A N - R O D A - 2  
- #   S I S T E M - P A K A R - K E N D A R A A N - R O D A - 2  
- 
+
